@@ -20,4 +20,5 @@ Kopf (Menü) und Fuss stehen in jeder Seite. Wer einen Menüpunkt ändert, ände
 
 ## Ändern
 Texte direkt in den HTML-Dateien ändern, committen und pushen: Vercel veröffentlicht automatisch neu.
+Nach einer Änderung an `style.css` oder `main.js` die Zahl hinter `?v=` in allen Seiten um 1 erhöhen.
 Die E-Mail-Adresse kommt in mehreren Seiten und in `assets/js/main.js` vor (Suchen und Ersetzen über alle Dateien).
