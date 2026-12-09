@@ -22,7 +22,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/assets/fonts/nunito-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/style.css?v=5">
+<link rel="stylesheet" href="/assets/css/style.css?v=6">
 </head>
 <body>
 <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
@@ -70,17 +70,17 @@
         <div class="field-row">
           <div class="field">
             <label for="f-name">Ihr Name</label>
-            <input id="f-name" name="name" type="text" autocomplete="name" required>
+            <input id="f-name" name="name" type="text" autocomplete="name" maxlength="100" required>
           </div>
           <div class="field">
             <label for="f-mail">E-Mail</label>
-            <input id="f-mail" name="email" type="email" autocomplete="email" required>
+            <input id="f-mail" name="email" type="email" autocomplete="email" maxlength="120" required>
           </div>
         </div>
         <div class="field-row">
           <div class="field">
             <label for="f-tel">Telefon <span class="hint">(freiwillig)</span></label>
-            <input id="f-tel" name="telefon" type="tel" autocomplete="tel">
+            <input id="f-tel" name="telefon" type="tel" autocomplete="tel" maxlength="30">
           </div>
           <div class="field">
             <label for="f-klasse">Klasse des Kindes</label>
@@ -111,7 +111,7 @@
         </fieldset>
         <div class="field">
           <label for="f-msg">Nachricht <span class="hint">(freiwillig)</span></label>
-          <textarea id="f-msg" name="nachricht"></textarea>
+          <textarea id="f-msg" name="nachricht" maxlength="1200"></textarea>
         </div>
         <p class="form-error" id="form-error" role="alert"></p>
         <button class="btn btn--primary" type="submit">Anfrage per E-Mail senden</button>
@@ -175,6 +175,7 @@
   </ul>
 </nav>
 
-<script src="/assets/js/main.js?v=5" defer></script>
+<script src="/assets/js/main.js?v=6" defer></script>
+<script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>
