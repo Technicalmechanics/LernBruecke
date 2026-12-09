@@ -3,8 +3,16 @@
 Statische Website (HTML, CSS, etwas JavaScript), ohne Build-Schritt. Gehostet auf Vercel.
 
 ## Dateien
-- `index.html`: Startseite mit allen Bereichen (Fächer, Ablauf, Preise, Über uns, Unterstützen, FAQ, Anfrage)
-- `impressum.html`, `datenschutz.html`, `404.html`
+- `index.html`: Startseite (Versprechen, Warum, Überblick)
+- `angebot.html`: Fächer, Ablauf eines Samstags, Lernbegleitung
+- `preise.html`: Preis und warum nicht gratis
+- `ueber-uns.html`: Idee und Ziele
+- `unterstuetzen.html`: Spenden, Räume, Mitarbeit
+- `fragen.html`: häufige Fragen
+- `kontakt.html`: Anfrageformular
+- `impressum.html`, `datenschutz.html`, `404.html`, `sitemap.xml`
+
+Kopf (Menü) und Fuss stehen in jeder Seite. Wer einen Menüpunkt ändert, ändert ihn in allen Seiten.
 - `assets/css/style.css`: Gestaltung (Farben oben unter `:root`)
 - `assets/js/main.js`: Handy-Menü und Anfrageformular (öffnet eine fertige E-Mail)
 - `assets/fonts/`: Schriften Nunito und Atkinson Hyperlegible (SIL Open Font License), selbst gehostet
@@ -12,4 +20,4 @@ Statische Website (HTML, CSS, etwas JavaScript), ohne Build-Schritt. Gehostet au
 
 ## Ändern
 Texte direkt in den HTML-Dateien ändern, committen und pushen: Vercel veröffentlicht automatisch neu.
-Die E-Mail-Adresse kommt in `index.html`, `impressum.html`, `datenschutz.html` und `assets/js/main.js` vor.
+Die E-Mail-Adresse kommt in mehreren Seiten und in `assets/js/main.js` vor (Suchen und Ersetzen über alle Dateien).

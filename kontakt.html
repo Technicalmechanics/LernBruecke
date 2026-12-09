@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Platz anfragen – LernBrücke St. Gallen</title>
+<meta name="description" content="Fragen Sie unverbindlich einen Platz in der LernBrücke St. Gallen für das Schuljahr 2027/28 an.">
+<meta name="theme-color" content="#1F5C5A">
+<link rel="canonical" href="https://lernbruecke-tawny.vercel.app/kontakt">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_CH">
+<meta property="og:title" content="Platz anfragen – LernBrücke St. Gallen">
+<meta property="og:description" content="Fragen Sie unverbindlich einen Platz in der LernBrücke St. Gallen für das Schuljahr 2027/28 an.">
+<meta property="og:image" content="https://lernbruecke-tawny.vercel.app/assets/img/og-image.png">
+<meta property="og:url" content="https://lernbruecke-tawny.vercel.app/kontakt">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/assets/fonts/nunito-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="LernBrücke St. Gallen, zur Startseite">
+      <svg viewBox="0 0 120 80" aria-hidden="true"><path d="M10 70 Q60 0 110 70" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/><path d="M35 70V46M60 70V38M85 70V46" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M4 72H116" stroke="#fff" stroke-width="6" stroke-linecap="round"/><circle cx="60" cy="20" r="8" fill="#F08A4B"/></svg>
+      <span>LernBrücke <span class="brand-place">St. Gallen</span></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menü</button>
+    <nav class="site-nav" id="site-nav" aria-label="Hauptnavigation">
+      <ul>
+        <li><a href="/angebot">Angebot</a></li>
+        <li><a href="/preise">Preise</a></li>
+        <li><a href="/ueber-uns">Über uns</a></li>
+        <li><a href="/unterstuetzen">Unterstützen</a></li>
+        <li><a href="/fragen">Fragen</a></li>
+        <li><a class="nav-cta" href="/kontakt" aria-current="page">Platz anfragen</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="inhalt">
+  <section class="page-hero" aria-labelledby="page-title">
+    <div class="wrap">
+      <h1 id="page-title">Platz anfragen</h1>
+      <p class="lede">Pro Gruppe gibt es 20 Plätze. Wir melden uns innerhalb weniger Tage persönlich.</p>
+    </div>
+  </section>
+  <section class="section section--mint" id="anfrage-bereich" aria-labelledby="kontakt-title">
+    <div class="wrap contact">
+      <div class="contact-info">
+        <h2 id="kontakt-title">Unverbindlich anfragen</h2>
+        <p class="lede">Die Anmeldung für das Schuljahr 2027/28 ist offen. Schicken Sie uns eine unverbindliche Anfrage, wir melden uns persönlich.</p>
+        <div>
+          <p>Lieber direkt per E-Mail?</p>
+          <a class="contact-mail" href="mailto:lernbruecke.sg@gmail.com">lernbruecke.sg@gmail.com</a>
+        </div>
+        <p class="source">LernBrücke St. Gallen, Ahmed Mohamed, St. Gallen</p>
+      </div>
+
+      <form class="form" id="anfrage" novalidate>
+        <div class="field-row">
+          <div class="field">
+            <label for="f-name">Ihr Name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="f-mail">E-Mail</label>
+            <input id="f-mail" name="email" type="email" autocomplete="email" required>
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="f-tel">Telefon <span class="hint">(freiwillig)</span></label>
+            <input id="f-tel" name="telefon" type="tel" autocomplete="tel">
+          </div>
+          <div class="field">
+            <label for="f-klasse">Klasse des Kindes</label>
+            <select id="f-klasse" name="klasse" required>
+              <option value="">Bitte wählen</option>
+              <option>3. Klasse</option><option>4. Klasse</option><option>5. Klasse</option>
+              <option>6. Klasse</option><option>7. Klasse</option><option>8. Klasse</option><option>9. Klasse</option>
+            </select>
+          </div>
+        </div>
+        <fieldset>
+          <legend>Fächer</legend>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="fach" value="Mathematik"><span>Mathe</span></label>
+            <label class="choice"><input type="checkbox" name="fach" value="Deutsch"><span>Deutsch</span></label>
+            <label class="choice"><input type="checkbox" name="fach" value="Englisch"><span>Englisch</span></label>
+            <label class="choice"><input type="checkbox" name="fach" value="Französisch"><span>Französisch</span></label>
+            <label class="choice"><input type="checkbox" name="fach" value="Informatik"><span>Informatik</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Gewünschte Gruppe</legend>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="gruppe" value="Vormittag 09–12 Uhr" checked><span>Vormittag</span></label>
+            <label class="choice"><input type="radio" name="gruppe" value="Nachmittag 13–16 Uhr"><span>Nachmittag</span></label>
+            <label class="choice"><input type="radio" name="gruppe" value="egal"><span>Egal</span></label>
+          </div>
+        </fieldset>
+        <div class="field">
+          <label for="f-msg">Nachricht <span class="hint">(freiwillig)</span></label>
+          <textarea id="f-msg" name="nachricht"></textarea>
+        </div>
+        <p class="form-error" id="form-error" role="alert"></p>
+        <button class="btn btn--primary" type="submit">Anfrage per E-Mail senden</button>
+        <p class="form-note">Beim Senden öffnet sich Ihr E-Mail-Programm mit der fertigen Nachricht. Ihre Angaben werden nicht auf dieser Website gespeichert. Mehr in der <a href="/datenschutz">Datenschutzerklärung</a>.</p>
+        <p class="form-status" id="form-status" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="/" aria-label="LernBrücke St. Gallen, zur Startseite">
+          <svg viewBox="0 0 120 80" aria-hidden="true"><path d="M10 70 Q60 0 110 70" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/><path d="M35 70V46M60 70V38M85 70V46" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M4 72H116" stroke="#fff" stroke-width="6" stroke-linecap="round"/><circle cx="60" cy="20" r="8" fill="#F08A4B"/></svg>
+          <span>LernBrücke</span>
+        </a>
+        <p>Bezahlbare Nachhilfe am Samstag für Kinder der 3. bis 9. Klasse in St. Gallen.</p>
+      </div>
+      <div>
+        <h2>Seiten</h2>
+        <ul>
+          <li><a href="/angebot">Angebot</a></li>
+          <li><a href="/preise">Preise</a></li>
+          <li><a href="/ueber-uns">Über uns</a></li>
+          <li><a href="/unterstuetzen">Unterstützen</a></li>
+          <li><a href="/fragen">Häufige Fragen</a></li>
+          <li><a href="/kontakt">Platz anfragen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Kontakt</h2>
+        <ul>
+          <li><a href="mailto:lernbruecke.sg@gmail.com">lernbruecke.sg@gmail.com</a></li>
+          <li>St. Gallen, Kanton St. Gallen</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Rechtliches</h2>
+        <ul>
+          <li><a href="/impressum">Impressum</a></li>
+          <li><a href="/datenschutz">Datenschutz</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 LernBrücke St. Gallen</span>
+      <span>Ein Projekt von Ahmed Mohamed</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/js/main.js" defer></script>
+</body>
+</html>

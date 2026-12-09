@@ -269,7 +269,8 @@ fieldset { border: 0; margin: 0; padding: 0; display: grid; gap: 0.5rem; }
 .site-footer { background: var(--petrol-deep); color: var(--on-petrol-soft); padding-block: 3rem 2rem; font-size: var(--step--1); }
 .site-footer a { color: #fff; }
 .footer-grid { display: grid; gap: 2rem; }
-@media (min-width: 760px) { .footer-grid { grid-template-columns: 1.4fr 1fr 1fr; } }
+@media (min-width: 760px) { .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1000px) { .footer-grid { grid-template-columns: 1.4fr 1fr 1fr 1fr; } }
 .footer-grid h2 { font-size: 1rem; color: #fff; margin-bottom: 0.6rem; max-width: none; }
 .footer-grid ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.4rem; }
 .footer-brand { display: grid; gap: 0.75rem; max-width: 22rem; }
@@ -284,3 +285,25 @@ fieldset { border: 0; margin: 0; padding: 0; display: grid; gap: 0.5rem; }
 .prose p, .prose ul { margin: 0 0 1rem; }
 .prose ul { padding-left: 1.25rem; }
 .prose li + li { margin-top: 0.35rem; }
+
+/* Mehrseitige Navigation */
+.site-nav a[aria-current="page"] { background: rgba(255,255,255,0.14); }
+.site-nav .nav-cta[aria-current="page"] { background: #9C4513; }
+.page-hero { padding-block: clamp(2.75rem, 6vw, 4.5rem); }
+.page-hero .wrap { display: grid; gap: 1rem; }
+.page-hero h1 { max-width: 20ch; }
+.page-hero .lede { color: var(--on-petrol-soft); }
+
+/* Startseite: Überblick */
+.overview { list-style: none; margin: 0; padding: 0; display: grid; border-top: 2px solid var(--petrol); }
+.overview li { border-bottom: 1px solid var(--mint-line); }
+.overview a { display: grid; gap: 0.35rem 2rem; padding: 1.35rem 0.25rem; text-decoration: none; color: var(--ink); }
+@media (min-width: 760px) { .overview a { grid-template-columns: 15rem 1fr; align-items: baseline; } }
+.overview strong { font-family: var(--font-display); font-weight: 900; font-size: 1.35rem; color: var(--petrol-deep); }
+.overview span { color: var(--muted); max-width: 44rem; }
+.overview a:hover strong { color: var(--orange-ink); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+
+/* Aufforderung am Seitenende */
+.cta-band { background: var(--petrol); color: #fff; padding-block: clamp(3rem, 6vw, 4.5rem); }
+.cta-band .wrap { display: grid; gap: 1.5rem; justify-items: start; }
+.cta-band h2 { color: #fff; max-width: 24ch; }
