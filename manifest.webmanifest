@@ -1,0 +1,16 @@
+{
+  "name": "LernBrücke St. Gallen",
+  "short_name": "LernBrücke",
+  "description": "Bezahlbare Nachhilfe am Samstag für Kinder der 3. bis 9. Klasse in St. Gallen.",
+  "lang": "de-CH",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#1F5C5A",
+  "theme_color": "#1F5C5A",
+  "icons": [
+    { "src": "/assets/img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/img/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
